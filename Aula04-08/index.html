@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de compra</title>
+    <link rel="stylesheet" href="./style.css"
+</head>
+<body>
+    <main>
+    <!--Adicionar uma imagem para melhorar o visual da lista-->
+    <img src="Compras.jpg" alt="sacola de compras"/>
+    <!--Cria uma seção de formulário-->
+    <form>
+        <!--Cria uma nova caixa de entrada para digitar itens da lista-->
+        <input class="input-item" id="input-item" type="text"
+placeholder="Digite o item que deseja adicionar " />
+        <button class="button-item" id="adicionar-item"
+    type="button"> Salvar item</button>
+    </form>
+
+    <!--Região onde serão exibidos os itens-->
+    <div class="contaider-lista">
+        <h2>Lista de Compras</h2>
+        <hr />
+        <ul id="Lista-de-compras">
+            <p class="mensagem-lista-vazia">Não há item nenhum na lista</p>
+        </ul>
+    </div>
+    </main>
+    <!--Module permite que os scripts possam ser divididos em aaquivos-->
+    <script type="module" src="index.js"></script>
+</body>
+</html>
